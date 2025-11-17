@@ -1,0 +1,7 @@
+*.o
+cipher_app
+*.enc
+*.dec
+*~
+*.bak
+.DS_Store
